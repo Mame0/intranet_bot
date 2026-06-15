@@ -1,0 +1,14 @@
+# Credenciales y tokens — NUNCA versionar
+.env
+
+# Sesión persistente de Playwright (cookies/login)
+sesion_atenea/
+
+# Estado de ofertas ya notificadas
+ofertas_vistas.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
